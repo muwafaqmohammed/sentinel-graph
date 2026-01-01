@@ -1,0 +1,4 @@
+[OK] Connected to Redis (The Nerve Center)
+[OK] Connected to PostgreSQL (sentinel_core)
+[SYSTEM] Sentinel Engine Online. Monitoring Redis Stream...
+PostgreSQL connection closed.

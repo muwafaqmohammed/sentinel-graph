@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "E:\scrp\sentinel_engine.py", line 135, in <module>
+    run_engine_loop()
+    ~~~~~~~~~~~~~~~^^
+  File "E:\scrp\sentinel_engine.py", line 126, in run_engine_loop
+    engine.process_stream()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\scrp\sentinel_engine.py", line 44, in process_stream
+    data = {k.decode('utf-8'): v.decode('utf-8') for k, v in data_bytes.items()}
+            ^^^^^^^^
+AttributeError: 'str' object has no attribute 'decode'. Did you mean: 'encode'?
